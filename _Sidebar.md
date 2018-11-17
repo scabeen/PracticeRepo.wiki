@@ -1,5 +1,5 @@
 #### Side Bar
 
-- Download Git for Mac, [Here](https://desktop.github.com)
-- Relevant 1 
-- Relevant 2
+- [Git for Mac](https://desktop.github.com)
+- [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers)
+- [GFM Cheatsheet](https://github.github.com/gfm/)
